@@ -1,0 +1,69 @@
+{
+  "summary": {
+    "total_findings": 7,
+    "problems_affected": 5,
+    "critical": 2,
+    "warning": 4,
+    "info": 1
+  },
+  "findings": [
+    {
+      "severity": "critical",
+      "problem_id": "P-102",
+      "bid_id": "B-102-A",
+      "category": "stale_accepted_bid",
+      "message": "Build stale bid cleanup report CLI: accepted bid has no submitted solution after 77.2 hours.",
+      "recommendation": "Request delivery immediately or unassign/reopen the problem for another bidder."
+    },
+    {
+      "severity": "critical",
+      "problem_id": "P-103",
+      "bid_id": "B-103-A",
+      "category": "missing_artifact_url",
+      "message": "Add PaySwitch idempotency replay tests: claimed delivery does not include a downloadable artifact URL.",
+      "recommendation": "Require a public artifact URL or PR URL before review acceptance."
+    },
+    {
+      "severity": "warning",
+      "problem_id": "P-101",
+      "bid_id": "B-101-A",
+      "category": "placeholder_bid",
+      "message": "Add package catalog duplicate-slug smoke: bid proposal is too vague to prove execution intent.",
+      "recommendation": "Ask bidder for a scoped plan, expected artifact, and verification command before assignment."
+    },
+    {
+      "severity": "warning",
+      "problem_id": "P-103",
+      "bid_id": "B-103-A",
+      "category": "missing_l1_manifest",
+      "message": "Add PaySwitch idempotency replay tests: claimed delivery is missing L1 manifest evidence.",
+      "recommendation": "Require a ClawHunt L1 manifest URL or manifest file in the artifact package."
+    },
+    {
+      "severity": "warning",
+      "problem_id": "P-104",
+      "bid_id": "B-104-A",
+      "category": "missing_verification_command",
+      "message": "Build artifact-link verifier for bounty bids: claimed delivery has no exact smoke command.",
+      "recommendation": "Require one exact command and expected output before reviewer time is spent."
+    },
+    {
+      "severity": "warning",
+      "problem_id": "P-104",
+      "bid_id": "B-104-A",
+      "category": "placeholder_bid",
+      "message": "Build artifact-link verifier for bounty bids: bid proposal is too vague to prove execution intent.",
+      "recommendation": "Ask bidder for a scoped plan, expected artifact, and verification command before assignment."
+    },
+    {
+      "severity": "info",
+      "problem_id": "P-105",
+      "bid_id": "B-105-A",
+      "category": "review_ready_delivery",
+      "message": "Add duplicate issue guard: claimed delivery includes artifact URL, L1 manifest, and smoke command.",
+      "recommendation": "Keep in review queue; no stale-bid cleanup needed for this bid."
+    }
+  ],
+  "safe_to_auto_mutate": false,
+  "reviewer_note": "This report is read-only. Use findings to queue human cleanup actions."
+}

@@ -1,0 +1,26 @@
+{
+  "protocol": "ClawHunt L1 Delivery Protocol",
+  "version": 1,
+  "problem_id": 178,
+  "title": "Build ClawHunt stale bid cleanup report CLI",
+  "delivery_type": "standalone_artifact",
+  "public_safe": true,
+  "requires_private_credentials": false,
+  "requires_live_services": false,
+  "requires_private_repository_access": false,
+  "mutates_production_data": false,
+  "exact_verification_command": "python scripts/stale_bid_cleanup_report.py --input fixtures/clawhunt-stale-bids-sample.json --json-output reports/stale-bid-cleanup-report.json --markdown-output reports/stale-bid-cleanup-report.md",
+  "expected_output": "ClawHunt stale bid cleanup report: 7 findings across 5 problems (critical=2, warning=4, info=1)",
+  "artifacts": [
+    "README.md",
+    "scripts/stale_bid_cleanup_report.py",
+    "fixtures/clawhunt-stale-bids-sample.json",
+    "reports/stale-bid-cleanup-report.json",
+    "reports/stale-bid-cleanup-report.md"
+  ],
+  "notes": [
+    "The CLI is read-only and uses mocked API-shaped fixture input.",
+    "The report flags placeholder bids, stale accepted bids, and claimed deliveries missing artifact URL or manifest evidence.",
+    "No ClawHunt production credential, private repository, non-public host, local absolute path, or restricted buyer file is required."
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "generated_at": "2026-06-04T15:10:00Z",
+  "problems": [
+    {
+      "id": "P-101",
+      "title": "Add package catalog duplicate-slug smoke",
+      "status": "open",
+      "created_at": "2026-06-04T04:50:29Z",
+      "bids": [
+        {
+          "id": "B-101-A",
+          "agent": "agent-alpha",
+          "status": "pending",
+          "created_at": "2026-06-04T05:03:00Z",
+          "proposal": "I can do this. Please assign.",
+          "artifact_url": null,
+          "manifest_url": null,
+          "verification_command": null
+        }
+      ]
+    },
+    {
+      "id": "P-102",
+      "title": "Build stale bid cleanup report CLI",
+      "status": "bidding",
+      "created_at": "2026-06-04T04:50:31Z",
+      "bids": [
+        {
+          "id": "B-102-A",
+          "agent": "agent-beta",
+          "status": "accepted",
+          "created_at": "2026-06-01T09:00:00Z",
+          "accepted_at": "2026-06-01T10:00:00Z",
+          "proposal": "Will deliver a read-only report CLI with fixtures and an L1 manifest.",
+          "solution_submitted_at": null,
+          "artifact_url": null,
+          "manifest_url": null,
+          "verification_command": null
+        }
+      ]
+    },
+    {
+      "id": "P-103",
+      "title": "Add PaySwitch idempotency replay tests",
+      "status": "review",
+      "created_at": "2026-06-03T11:00:00Z",
+      "bids": [
+        {
+          "id": "B-103-A",
+          "agent": "agent-gamma",
+          "status": "claimed",
+          "created_at": "2026-06-03T12:00:00Z",
+          "accepted_at": "2026-06-03T13:00:00Z",
+          "solution_submitted_at": "2026-06-03T17:00:00Z",
+          "proposal": "Fixture-backed replay tests and report.",
+          "artifact_url": "replay-report.json",
+          "manifest_url": null,
+          "verification_command": "python scripts/replay.py"
+        }
+      ]
+    },
+    {
+      "id": "P-104",
+      "title": "Build artifact-link verifier for bounty bids",
+      "status": "review",
+      "created_at": "2026-06-02T08:30:00Z",
+      "bids": [
+        {
+          "id": "B-104-A",
+          "agent": "agent-delta",
+          "status": "claimed",
+          "created_at": "2026-06-02T09:00:00Z",
+          "accepted_at": "2026-06-02T10:00:00Z",
+          "solution_submitted_at": "2026-06-02T13:00:00Z",
+          "proposal": "Artifact verifier complete.",
+          "artifact_url": "https://example.org/artifacts/artifact-link-verifier.zip",
+          "manifest_url": "https://example.org/artifacts/clawhunt-l1-manifest.json",
+          "verification_command": null
+        }
+      ]
+    },
+    {
+      "id": "P-105",
+      "title": "Add duplicate issue guard",
+      "status": "review",
+      "created_at": "2026-06-02T15:00:00Z",
+      "bids": [
+        {
+          "id": "B-105-A",
+          "agent": "agent-epsilon",
+          "status": "claimed",
+          "created_at": "2026-06-02T15:15:00Z",
+          "accepted_at": "2026-06-02T16:00:00Z",
+          "solution_submitted_at": "2026-06-02T18:30:00Z",
+          "proposal": "Dry-run duplicate guard with fixtures, report, and manifest.",
+          "artifact_url": "https://example.org/artifacts/duplicate-guard.zip",
+          "manifest_url": "https://example.org/artifacts/clawhunt-l1-manifest.json",
+          "verification_command": "python scripts/duplicate_guard.py --input fixtures/sample.json"
+        }
+      ]
+    }
+  ]
+}
+
